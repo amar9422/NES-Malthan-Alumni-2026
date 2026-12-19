@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#173d69">
+<title>माजी विद्यार्थी नोंदणी 2026 | न्यू इंग्लिश स्कूल मलठण</title>
+<style>
+:root{--navy:#173d69;--blue:#245b91;--gold:#f0b429;--bg:#f3f6fa;--ink:#172334}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:"Noto Sans Devanagari","Mangal",system-ui,sans-serif;color:var(--ink);line-height:1.55}
+.wrap{max-width:760px;margin:28px auto;padding:0 14px}
+header{background:linear-gradient(135deg,#173d69,#28669c);color:#fff;text-align:center;padding:28px 18px;border-radius:18px 18px 0 0}
+.logo{width:76px;height:76px;object-fit:contain;background:#fff;border-radius:50%;padding:7px;margin-bottom:8px}
+.school{font-size:clamp(22px,5vw,30px);font-weight:800;margin:4px 0}.trust{font-size:17px}.address{font-size:14px;opacity:.94}
+.year{display:inline-block;background:var(--gold);color:#182536;font-weight:800;padding:7px 16px;border-radius:30px;margin-top:13px}
+main{background:#fff;padding:24px;border-radius:0 0 18px 18px;box-shadow:0 10px 30px #1b355015}
+h2{text-align:center;color:var(--navy);margin:0 0 5px;font-size:23px}.intro{text-align:center;color:#637083;font-size:14px;margin:0 0 22px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:6px}.full{grid-column:1/-1}
+label{font-weight:700;font-size:15px}input,select,textarea{width:100%;padding:12px 13px;border:1px solid #cbd5e1;border-radius:9px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid #8bb8e8;border-color:var(--blue)}
+textarea{min-height:92px;resize:vertical}.hint{font-size:12px;color:#64748b}
+button{width:100%;border:0;border-radius:10px;background:var(--navy);color:#fff;padding:14px;font:inherit;font-size:17px;font-weight:800;cursor:pointer;margin-top:20px}
+button:disabled{opacity:.65;cursor:wait}
+#status{display:none;padding:12px;border-radius:9px;margin-top:14px;text-align:center;font-weight:700}#status.ok{display:block;background:#e8f7ed;color:#176534}#status.err{display:block;background:#fff0f0;color:#a32020}
+.staff{margin-top:24px;padding:17px;background:#f2f6fb;border-radius:12px}.staff h3{color:var(--navy);text-align:center;margin:0 0 10px}.staff p{margin:5px 0}.tagline{text-align:center;color:var(--navy);font-weight:800;margin:20px 0 0}
+footer{text-align:center;color:#64748b;font-size:12px;padding:16px}
+@media(max-width:560px){.wrap{margin:12px auto}.grid{grid-template-columns:1fr}main{padding:18px}.full{grid-column:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="trust">रयत शिक्षण संस्थेचे</div>
+  <div class="school">न्यू इंग्लिश स्कूल, मलठण</div>
+  <div class="address">ता. शिरूर, जिल्हा पुणे – 412218</div>
+  <div class="year">माजी विद्यार्थी नोंदणी फॉर्म – 2026</div>
+</header>
+<main>
+  <h2>माजी विद्यार्थी नोंदणी</h2>
+  <p class="intro">शाळेच्या माजी विद्यार्थी परिवाराशी जोडले जाण्यासाठी खालील माहिती भरा.</p>
+  <form id="registrationForm">
+    <div class="grid">
+      <div class="field full">
+        <label for="name">माजी विद्यार्थ्यांचे पूर्ण नाव *</label>
+        <input id="name" name="name" required maxlength="100" autocomplete="name" placeholder="आपले पूर्ण नाव">
+      </div>
+      <div class="field">
+        <label for="mobile">मोबाईल नंबर *</label>
+        <input id="mobile" name="mobile" required inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10 अंकी मोबाईल नंबर">
+      </div>
+      <div class="field">
+        <label for="className">वर्ग *</label>
+        <select id="className" name="className" required>
+          <option value="">वर्ग निवडा</option><option>इयत्ता ७ वी</option><option>इयत्ता ८ वी</option><option>इयत्ता ९ वी</option><option>इयत्ता १० वी</option><option>इयत्ता ११ वी </option><option>इयत्ता १२ वी</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="yearCompleted">विद्यालयातील शिक्षण पूर्ण केलेले वर्ष *</label>
+        <input id="yearCompleted" name="yearCompleted" type="number" required min="1965" max="2026" placeholder="उदा. 2010">
+      </div>
+      <div class="field">
+        <label for="education">सध्याचे शिक्षण</label>
+        <input id="education" name="education" maxlength="120" placeholder="उदा. पदवी, पदव्युत्तर">
+      </div>
+      <div class="field full">
+        <label for="occupation">व्यवसाय / नोकरी</label>
+        <input id="occupation" name="occupation" maxlength="150" placeholder="आपला व्यवसाय किंवा नोकरी">
+      </div>
+      <div class="field full">
+        <label for="address">संपूर्ण पत्ता *</label>
+        <textarea id="address" name="address" required maxlength="500" autocomplete="street-address" placeholder="गाव, तालुका, जिल्हा, पिनकोड"></textarea>
+      </div>
+    </div>
+    <p class="hint">* चिन्ह असलेली माहिती भरणे आवश्यक आहे. आपली वैयक्तिक माहिती शाळेच्या नोंदीसाठी वापरली जाईल; ती सार्वजनिकपणे दाखवली जाणार नाही.</p>
+    <button id="submitBtn" type="submit">नोंदणी सबमिट करा</button>
+    <div id="status" role="status" aria-live="polite"></div>
+  </form>
+  <section class="staff">
+    <h3>शाळेचे पदाधिकारी</h3>
+    <p><strong>प्राचार्य :</strong> श्री. सरोदे ए. के. साहेब</p>
+    <p><strong>पर्यवेक्षिका :</strong> सौ. टिकले एस. जे. मॅडम</p>
+    <p><strong>उपशिक्षक :</strong> श्री. नरुटे के. सी. सर</p>
+  </section>
+  <p class="tagline">आपली शाळा, आपला अभिमान!</p>
+</main>
+<footer>रयत शिक्षण संस्थेचे | न्यू इंग्लिश स्कूल, मलठण</footer>
+</div>
+<script>
+/* Google Apps Script Web App URL येथे पेस्ट करा. */
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyoN40jR2jAcY4fDBT5r96MUQaiCYJJ2f-DhmmG6Iql9bn2r6yHrdNbYLrRRb84cPyhzw/exec";
+
+const form = document.getElementById("registrationForm");
+const button = document.getElementById("submitBtn");
+const statusBox = document.getElementById("status");
+
+form.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  statusBox.className = "";
+  statusBox.style.display = "none";
+
+  if (SCRIPT_URL.includes("PASTE_YOUR")) {
+    statusBox.textContent = "वेबसाइटची Google Sheets जोडणी अजून पूर्ण केलेली नाही. README मधील सेटअप पूर्ण करा.";
+    statusBox.className = "err";
+    return;
+  }
+
+  const data = Object.fromEntries(new FormData(form).entries());
+  data.submittedAt = new Date().toISOString();
+  button.disabled = true;
+  button.textContent = "नोंदणी पाठवत आहे...";
+
+  try {
+    await fetch(SCRIPT_URL, {
+      method: "POST",
+      mode: "no-cors",
+      headers: {"Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"},
+      body: new URLSearchParams(data).toString()
+    });
+    statusBox.textContent = "आपली नोंदणी पाठवली आहे. धन्यवाद!";
+    statusBox.className = "ok";
+    form.reset();
+  } catch (error) {
+    statusBox.textContent = "नोंदणी पाठवता आली नाही. इंटरनेट तपासून पुन्हा प्रयत्न करा.";
+    statusBox.className = "err";
+  } finally {
+    button.disabled = false;
+    button.textContent = "नोंदणी सबमिट करा";
+  }
+});
+</script>
+</body>
+</html>
